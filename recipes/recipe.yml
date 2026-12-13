@@ -2,7 +2,7 @@
 name: aurora-dx-nvidia-open-paper
 description: Custom Aurora DX Nvidia Open with Roc Toolkit and Yakuake drop-down terminal
 base-image: ghcr.io/ublue-os/aurora-dx-nvidia-open
-image-version: stable # Change to 'latest' if you prefer bleeding-edge tracking
+image-version: latest # Change to 'latest' if you prefer bleeding-edge tracking
 
 modules:
   - type: signing
