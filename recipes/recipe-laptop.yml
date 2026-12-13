@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+name: paper-laptop
+description: Custom uBlue image for Paper's laptop
+base-image: ghcr.io/ublue-os/bluefin-dx
+image-version: stable # Change to 'latest' if you prefer bleeding-edge tracking
+
+modules:
+  - type: signing
+  - from-file: common-packages.yml
+  - from-file: common-flatpaks.yml
+  - from-file: common-extensions.yml
+  - from-file: common-fonts.yml

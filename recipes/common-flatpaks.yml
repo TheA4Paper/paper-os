@@ -1,0 +1,25 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/module-list-v1.json
+
+modules:
+  - type: default-flatpaks
+    configurations:
+      - notify: true
+        scope: system
+        install:
+          - com.bitwarden.desktop
+          - com.valvesoftware.Steam
+          - dev.vencord.Vesktop
+          - org.prismlauncher.PrismLauncher
+          - org.videolan.VLC
+          - org.qbittorrent.qBittorrent
+          - org.onlyoffice.desktopeditors
+          - org.deskflow.deskflow
+          - io.github.peazip.PeaZip
+          - org.kde.kate
+          - com.heroicgameslauncher.hgl
+          - net.lutris.Lutris
+          - com.usebottles.bottles
+          - com.vysp3r.ProtonPlus
+          - org.jdownloader.JDownloader 
+

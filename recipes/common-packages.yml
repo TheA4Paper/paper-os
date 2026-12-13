@@ -1,0 +1,16 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/module-list-v1.json
+
+modules:
+  - type: dnf
+    install:
+      packages:
+        - pipewire-module-roc
+        - roc-toolkit
+        - gnome-shell-extension-ddterm
+        - brightnessctl
+        - unrar
+  - type: script
+    scripts:
+      - HideTopBarPatch.sh
+ 
