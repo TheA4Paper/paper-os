@@ -1,25 +1,24 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
-name: aurora-dx-nvidia-open-paper
-description: Custom Aurora DX Nvidia Open with Roc Toolkit and Yakuake drop-down terminal
-base-image: ghcr.io/ublue-os/aurora-dx-nvidia-open
-image-version: latest # Change to 'latest' if you prefer bleeding-edge tracking
+name: paper-pc
+description: Custom uBlue image for Paper
+base-image: ghcr.io/ublue-os/bluefin-dx-nvidia-open 
+image-version: stable # Change to 'latest' if you prefer bleeding-edge tracking
 
 modules:
   - type: signing
   - type: dnf
     install:
       packages:
-        - yakuake
         - pipewire-module-roc
         - roc-toolkit
+        - gnome-shell-extension-ddterm
+        - brightnessctl
+        - unrar
   - type: default-flatpaks
     configurations:
       - notify: true
         scope: system
         install:
-          - io.github.getnf.embellish
-          - io.podman_desktop.PodmanDesktop
-          - me.iepure.devtoolbox
           - com.bitwarden.desktop
           - com.valvesoftware.Steam
           - dev.vencord.Vesktop
@@ -27,11 +26,21 @@ modules:
           - org.videolan.VLC
           - org.qbittorrent.qBittorrent
           - org.onlyoffice.desktopeditors
+          - org.deskflow.deskflow
+          - io.github.peazip.PeaZip
+          - org.kde.kate
           - com.heroicgameslauncher.hgl
           - net.lutris.Lutris
           - com.usebottles.bottles
           - com.vysp3r.ProtonPlus
-          - org.jdownloader.JDownloader
+          - org.jdownloader.JDownloader 
+  - type: gnome-extensions
+    install:
+      - 545 # Hide Top Bar
+      - 779 # Clipboard Indicator
+  - type: script
+    scripts:
+      - HideTopBarPatch.sh
   - type: fonts
     fonts:
       google-fonts:
