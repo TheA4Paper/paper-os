@@ -10,7 +10,4 @@ modules:
         - gnome-shell-extension-ddterm
         - brightnessctl
         - unrar
-  - type: script
-    scripts:
-      - HideTopBarPatch.sh
- 
+
