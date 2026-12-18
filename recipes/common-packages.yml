@@ -10,4 +10,4 @@ modules:
         - gnome-shell-extension-ddterm
         - brightnessctl
         - unrar
-
+        - gamescope
